@@ -254,6 +254,6 @@ output, a wrong SILENCE loses the work.
 
 ## [0.1.0] - 2026-08-22
 
-First extraction from the `chiefofstaff` prototype after four adversarial review
+First extraction from a prototype in a private app repo after four adversarial review
 rounds. A `Stop` hook that asks whether the uncommitted code has been reviewed,
 and asks again after anything changes. 65 tests.

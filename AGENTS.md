@@ -17,7 +17,7 @@ It does **not** review anything and is **not** responsible for review quality. I
 knows one thing: *this work changed since I last asked about it.* Do not let the
 scope drift into reviewing, scoring, or gating.
 
-Origin: extracted from a prototype inside the `chiefofstaff` repo after four
+Origin: extracted from a prototype inside a private app repo after four
 adversarial review rounds, so that it can be built and released independently.
 `README.md` is the user-facing doc; `TODO.md` is the work queue and carries the
 reasoning behind everything deferred.
@@ -207,7 +207,7 @@ case for each before believing the fix is done.
   no vendored copy, so there is nothing to drift. It had NOT been dogfooded here
   through the entire attribution slice; the tool that nudges about unreviewed work
   was the one checkout it did not watch.
-- `chiefofstaff` carries a **vendored** copy at `.claude/hooks/review-loop.sh`
+- The app repo it came from carries a **vendored** copy at `.claude/hooks/review-loop.sh`
   with a provenance header and a body SHA — edits belong here, not there. It is
   registered on `Stop` only, so it fails open past the turn-window filter until
   its `UserPromptSubmit` registration lands.
