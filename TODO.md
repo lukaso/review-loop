@@ -1,6 +1,6 @@
 # review-loop — TODO
 
-Spun out of the chiefofstaff prototype after two review rounds. Each item is its
+Spun out of a prototype in a private app repo after two review rounds. Each item is its
 own slice with its own review.
 
 ## ~~Shared checkout makes the nudge lie about authorship~~ — DONE 2026-08-22
@@ -166,7 +166,7 @@ machine. Verified from `~/.claude/skills/gstack`:
       MERGE into an existing hooks array, never overwrite one — other tools
       register Stop hooks too, and clobbering a project's `commit-gate` or
       `verify-build` hook would be a serious regression.
-- [ ] **Install into chiefofstaff via that script**, so the install path is
+- [ ] **Install into the app repo it came from via that script**, so the install path is
       exercised by its first real user rather than by hand.
 - [x] **`CHANGELOG.md`**, in gstack's shape. Done 2026-08-23.
 - [ ] **`update-check`** — deferred deliberately: its job is comparing against
@@ -456,7 +456,7 @@ useful in bash today and survives the port unchanged.
 
 gstack detects `global-git`, `local-git`, `vendored` and `vendored-global`, and
 upgrades differently for each. review-loop supports one shape (a clone plus
-`./setup`), and `chiefofstaff` already carries a **vendored** copy with a
+`./setup`), and the app repo it came from already carries a **vendored** copy with a
 provenance header and a body SHA — so the vendored case exists in practice
 whether or not it is supported in design.
 

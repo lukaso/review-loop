@@ -5,7 +5,7 @@
  *   <repo>/.claude/hooks/review-loop.sh     the shim               (committed)
  *   <repo>/.claude/settings.json            3 registrations        (committed)
  *
- * settings.json is a CONTESTED FILE. chiefofstaff's already carries commit-gate,
+ * settings.json is a CONTESTED FILE. One app repo's already carries commit-gate,
  * push-eval-gate and verify-build-gate; another tool in this ecosystem does
  * `git add CLAUDE.md && git commit` with no pathspec and commits the whole index.
  * So the rules here are: merge never replace, preserve everything we did not
